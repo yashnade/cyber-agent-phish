@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+joblib
+flask
+streamlit
+tldextract
+requests
+beautifulsoup4
+lxml
+xgboost
+shap
+python-whois
